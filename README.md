@@ -83,5 +83,5 @@ A car-rental booking platform. It's a **Node.js + TypeScript API on PostgreSQL**
 - Looking for my next **backend role**, remote or in Lahore
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0f172a,100:0e7490" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0f172a,100:0e7490" alt="Footer wave" width="100%" />
 </p>
