@@ -38,6 +38,16 @@ A car-rental booking platform. It's a **Node.js + TypeScript API on PostgreSQL**
   <img src="https://github.com/zain4838/RentFlow/actions/workflows/ci.yml/badge.svg" alt="CI status" />
 </p>
 
+### 📦 More open-source backends
+
+| Project | What's inside |
+|---|---|
+| 📄 **[DocuChat](https://github.com/zain4838/DocuChat)** | Ask questions about PDFs and get answers **cited to the page**. pgvector + full-text **hybrid search**, a **BullMQ** ingestion worker, local embeddings, and answers streamed from Claude over SSE |
+| 🛍️ **[MarketGraph](https://github.com/zain4838/MarketGraph)** | Multi-vendor marketplace **GraphQL API on MongoDB**. DataLoader batching, cursor pagination, Redis caching, and a **transactional checkout that can't oversell** |
+| 📮 **[HookRelay](https://github.com/zain4838/HookRelay)** | **Webhook delivery service**. A Postgres `SKIP LOCKED` job queue, signed payloads, retries with backoff, dead-lettering, a circuit breaker and **SSRF protection** |
+
+All four have tests against real databases, Docker setups and CI.
+
 ### 🛠️ What I've built
 
 | | |
